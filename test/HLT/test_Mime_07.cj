@@ -5,7 +5,7 @@
 import std.unittest.*
 import std.unittest.testmacro.*
 import std.collection.*
-import mime.*
+import cangjie_tpc::mime.*
 
 @Test
 public class TestMime07 {

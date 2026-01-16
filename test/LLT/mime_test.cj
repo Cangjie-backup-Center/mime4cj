@@ -1,7 +1,7 @@
 // EXEC: cjc %import-path %L %l %f --test
 // EXEC: ./main 
 //--filter=*.Consistency
-import mime.*
+import cangjie_tpc::mime.*
 import std.collection.*
 import std.sort.*
 

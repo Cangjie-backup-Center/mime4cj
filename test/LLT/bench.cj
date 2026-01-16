@@ -2,7 +2,7 @@
 // EXEC: ./main 
 //--bench
 //--filter=*.Consistency
-import mime.*
+import cangjie_tpc::mime.*
 import std.collection.*
 
 @Test

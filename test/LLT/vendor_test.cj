@@ -2,7 +2,7 @@
 // EXEC: cjc %import-path %L %l %f mime_db.cj --test
 // EXEC: ./main 
 //--filter=*.Consistency
-import mime.*
+import cangjie_tpc::mime.*
 import std.collection.*
 
 let diffs = ArrayList<Array<ToString>>()

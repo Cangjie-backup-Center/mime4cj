@@ -5,7 +5,7 @@
 <p align="center">
 <img alt="" src="https://img.shields.io/badge/release-v1.0.3-brightgreen" style="display: inline-block;" />
 <img alt="" src="https://img.shields.io/badge/build-pass-brightgreen" style="display: inline-block;" />
-<img alt="" src="https://img.shields.io/badge/cjc-v1.0.4-brightgreen" style="display: inline-block;" />
+<img alt="" src="https://img.shields.io/badge/cjc-v1.1.0-brightgreen" style="display: inline-block;" />
 <img alt="" src="https://img.shields.io/badge/cjcov-99.6%25-brightgreen" style="display: inline-block;" />
 <img alt="" src="https://img.shields.io/badge/project-open-brightgreen" style="display: inline-block;" />
 </p>
@@ -52,7 +52,7 @@ cjpm build
 #### 完整版（800+ MIME 类型，1,000+ 扩展名）
 
 ```cj
-import mime.*
+import cangjie_tpc::mime.*
 
 MIME.getType('txt')                     // ⇨ 'text/plain'
 MIME.getExtension('text/plain')         // ⇨ 'txt'
@@ -63,7 +63,7 @@ MIME.getExtension('text/plain')         // ⇨ 'txt'
 `MIME_LITE`是轻量级替代版本，移除了非官方类型（如 "prs."、"x-" 和 "vnd.*" 前缀的 MIME 类型）
 
 ```cj
-import MIME.*
+import cangjie_tpc::mime.*
 
 MIME_LITE.getType('txt')                     // ⇨ 'text/plain'
 MIME_LITE.getExtension('text/plain')         // ⇨ 'txt'
